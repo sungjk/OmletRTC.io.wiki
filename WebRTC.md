@@ -1,1 +1,1 @@
-.
+https://github.com/SungjungKim/WebRTC/wiki
