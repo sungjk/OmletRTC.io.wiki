@@ -12,6 +12,7 @@ Omlet.document = {
 }
 ```
 
+
  Each function is asynchronous and accepts optionally a success callback, which is called with
 the result of the call in case of success (as a JSON object), and an error callback which is invoked
 if errors occur.
