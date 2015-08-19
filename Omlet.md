@@ -1,11 +1,10 @@
-#The Omlet API
-###The object model
+## The Omlet API
+#### The object model
 
  As introduced in the slides in class, the Omlet API for Web Apps is centered around the idea of a
-RDLs, or rich deep link.
- A rich deep link is a “deep link”, that is, a link that opens into an app instead of a web browser,
-with a set of associated metadata, such as a thumbnail, a title and a description.
-To create a RDLs, one would use the following API:
+RDLs, or rich deep link. <br>
+ A rich deep link is a “deep link”, that is, a link that opens into an app instead of a web browser, with a set of associated metadata, such as a thumbnail, a title and a description. <br>
+To create a RDLs, one would use the following API: <br>
 
 ```
 var movie = { title: "Die Hard",
@@ -31,14 +30,12 @@ always be window.location.href (that is, the current page). noun is a single wor
 describes what is being shared. Here we choose movie, so that the app will show Joe shared a movie
 in the notifications and chat list. The other fields should be self-explanatory. <br>
 
-The app flow
+#### The app flow 
 The interaction with a web app in Omlet follows two flows, which determine how the app receives
-the data from the chat and how it shares back.
-In the first flow, the app is activated from the drawer, and it receives no data from the chat. In
-this case, the expectation is that the app will produce some data or state, that will be sent back
-to the chat. <br>
-This happens through the call
-`Omlet.exit(rdl);`
+the data from the chat and how it shares back. <br>
+In the first flow, the app is activated from the drawer, and it receives no data from the chat. In this case, the expectation is that the app will produce some data or state, that will be sent back to the chat. <br>
+This happens through the call <br>
+`Omlet.exit(rdl);` <br>
 Where rdl is a rich deep link created as previously shown. <br>
 As the name of the API implies, this call exits the app and returns to the chat. In other words,
 apps in Omlet behave similarly to modal dialogs in desktop apps: they are summoned for a specific
