@@ -23,6 +23,7 @@ json: movie,
 webCallback: movie.links.alternate,
 callback: window.location.href,
 });
+```
 
 Here, we observe that the json argument is a free-form JSON object that represents all the state
 and useful information of the web app. callback is the actual link location, and most probably will
@@ -36,7 +37,7 @@ In the first flow, the app is activated from the drawer, and it receives no data
 this case, the expectation is that the app will produce some data or state, that will be sent back
 to the chat.
 This happens through the call
-Omlet.exit(rdl);
+`Omlet.exit(rdl);`
 Where rdl is a rich deep link created as previously shown.
 As the name of the API implies, this call exits the app and returns to the chat. In other words,
 apps in Omlet behave similarly to modal dialogs in desktop apps: they are summoned for a specific
