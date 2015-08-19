@@ -29,22 +29,22 @@ Here, we observe that the json argument is a free-form JSON object that represen
 and useful information of the web app. callback is the actual link location, and most probably will
 always be window.location.href (that is, the current page). noun is a single word that generically
 describes what is being shared. Here we choose movie, so that the app will show Joe shared a movie
-in the notifications and chat list. The other fields should be self-explanatory.
+in the notifications and chat list. The other fields should be self-explanatory. <br>
+
 The app flow
 The interaction with a web app in Omlet follows two flows, which determine how the app receives
 the data from the chat and how it shares back.
 In the first flow, the app is activated from the drawer, and it receives no data from the chat. In
 this case, the expectation is that the app will produce some data or state, that will be sent back
-to the chat.
+to the chat. <br>
 This happens through the call
 `Omlet.exit(rdl);`
-Where rdl is a rich deep link created as previously shown.
+Where rdl is a rich deep link created as previously shown. <br>
 As the name of the API implies, this call exits the app and returns to the chat. In other words,
 apps in Omlet behave similarly to modal dialogs in desktop apps: they are summoned for a specific
 purpose, they generate some interaction and some data, and they are closed after to let the user
-go back to his main focus (in this case, the Omlet chat).
-A simpler form of sharing is also possible, where the app just generates some text, and shares
-it as
+go back to his main focus (in this case, the Omlet chat). <br>
+A simpler form of sharing is also possible, where the app just generates some text, and shares it as
 
 ```
      var obj = {
